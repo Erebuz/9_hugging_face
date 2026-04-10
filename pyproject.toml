@@ -1,0 +1,15 @@
+[project]
+name = "9-hf"
+version = "0.1.0"
+description = "Add your description here"
+requires-python = ">=3.14"
+dependencies = [
+    "transformers>=4.36.0",
+    "torch>=2.0.0",
+    "accelerate>=0.21.0",
+    "bitsandbytes>=0.41.0",
+    "protobuf>=7.34.1",
+    "sentencepiece>=0.1.99",
+    "tiktoken>=0.5.0",
+    "python-dotenv>=1.2.2",
+]
